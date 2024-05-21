@@ -1,9 +1,19 @@
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+---
+title: Animal example
+---
+classDiagram
+    note "From Duck till Zebra"
+    Lobby<|-- GameManager
+    note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
+    GameManager: +mate()
+    class GameManager{
+        +InitCheck()
+    }
+    class Lobby{
+        +OnShow()
+        +OnShow()
+    }
 ```
 
 Function | Description | Parent
