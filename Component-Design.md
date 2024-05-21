@@ -1,7 +1,11 @@
 ```mermaid
-flowchart LR
-    Start --> Stop
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
+
 Function | Description | Parent
 -- | -- | --
 GameManager.InitCheck | Game event message send event "GoToLobby" or "GoToTutorial" | Slash Progress100
