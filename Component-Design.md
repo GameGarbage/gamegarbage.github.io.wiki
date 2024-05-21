@@ -1,4 +1,7 @@
-
+```mermaid
+flowchart LR
+    Start --> Stop
+```
 Function | Description | Parent
 -- | -- | --
 GameManager.InitCheck | Game event message send event "GoToLobby" or "GoToTutorial" | Slash Progress100
