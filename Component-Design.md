@@ -27,6 +27,41 @@ classDiagram
     }
 ```
 
+
+GameGird
+-- |
+cellsData is array(8,8) to handle grid table
+tiles is object contain tile (object user play)
+How to get an index tile? GetIndex(tile, "Column")
+SetUpCellsData: Setup on awake
+
+IAPManager 
+-- |
+IAPManager is manager in app purchase.
+
+GameManager
+-- |
+Game manager is an object, it manages assets, sound, ads, leaderboard, game items ...
+Start: wait IAPManager init
+
+GameModeClass
+-- |
+Game Mode is a specific "game play", it contains grid table, game user slot, game checking.
+
+GameChecking
+-- |
+run each Update event
+SetShadow, SetVirtual
+
+GameModes
+-- |
+Game Mode manager to expose interface for outside call, it contains refs to specific game play as game grid ref, game user slot ref, game score ref, game checking ref.
+
+GameScore
+-- |
+Object manage score
+AddScore > gameModes.modeClassic.starBar.CheckScore
+
 | Function                        | Description                                                 | Parent                        |
 | ------------------------------- | ----------------------------------------------------------- | ----------------------------- |
 | GameManager.InitCheck           | Game event message send event "GoToLobby" or "GoToTutorial" | Slash Progress100             |
