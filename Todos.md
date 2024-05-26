@@ -1,10 +1,13 @@
 # 003 - Start OpenRa server
 ```
-
 Refs:
 https://github.com/OpenRA/OpenRA/wiki/Dedicated-Server
 https://github.com/rmoriz/openra-dockerfile/tree/master
 ```
+- [x] New 
+- [x] Doing 
+- [x] Done
+
 # 002 - Game Strategy Tech Spike
 ```
 Research these approaches:
@@ -19,6 +22,7 @@ AC
 - [x] New 
 - [x] Doing 
 - [x] Done
+
 # 001 - Move project Jeweloku to github
 - [x] New 
 - [x] Doing 
