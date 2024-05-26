@@ -1,4 +1,10 @@
-# Game Strategy Tech Spike
+# 003 - Start OpenRa server
+```
+
+Refs:
+https://github.com/OpenRA/OpenRA/wiki/Dedicated-Server
+```
+# 002 - Game Strategy Tech Spike
 ```
 Research these approaches:
 - Make game Tower Defense base on source Unity Jeweloku
@@ -12,7 +18,7 @@ AC
 - [x] New 
 - [x] Doing 
 - [x] Done
-# Move project Jeweloku to github
+# 001 - Move project Jeweloku to github
 - [x] New 
 - [x] Doing 
 - [x] Done
